@@ -135,7 +135,7 @@
             "language": "Java",
             "license": "NOASSERTION",
             "last_commit": "2022-03-10T18:44:50Z",
-            "open_issues": 41,
+            "open_issues": 40,
             "owner": "mergebase",
             "repo": "log4j-detector",
             "stars": 640,
@@ -436,7 +436,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:06:08.601Z",
+    "last_updated": "2026-11-29T18:38:19.205Z",
     "original_repository_info": {
       "archived": false,
       "description": "An Awesome List of Log4Shell resources to help you stay informed and secure! 🔒",
@@ -448,7 +448,7 @@
       "open_issues": 1,
       "owner": "snyk-labs",
       "repo": "awesome-log4shell",
-      "stars": 231,
+      "stars": 230,
       "topics": [
         "awesome",
         "awesome-list",
